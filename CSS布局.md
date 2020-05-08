@@ -40,22 +40,22 @@ flexbox容器一共有6个属性：
 ***
 row
 
-![flex-direction-row](https://walker-files.oss-cn-beijing.aliyuncs.com/images/study/flex/flex-direction-row.png) 
+![row](https://walker-files.oss-cn-beijing.aliyuncs.com/images/study/flex/flex-direction-row.png)
 
 ***
 row-reverse
 
-![flex-direction-row](https://walker-files.oss-cn-beijing.aliyuncs.com/images/study/flex/flex-direction-row-reverse.png) 
+![row-reverse](https://walker-files.oss-cn-beijing.aliyuncs.com/images/study/flex/flex-direction-row-reverse.png) 
 
 ***
 column
 
-![flex-direction-row](https://walker-files.oss-cn-beijing.aliyuncs.com/images/study/flex/flex-direction-column.png) 
+![column](https://walker-files.oss-cn-beijing.aliyuncs.com/images/study/flex/flex-direction-column.png) 
 
 ***
 column-reverse
 
-![flex-direction-row](https://walker-files.oss-cn-beijing.aliyuncs.com/images/study/flex/flex-direction-column-reverse.png) 
+![column-reveres](https://walker-files.oss-cn-beijing.aliyuncs.com/images/study/flex/flex-direction-column-reverse.png) 
 
 #### flex-wrap 如果容器内项目超过了主轴长度，是否要换行显示
 ```css
